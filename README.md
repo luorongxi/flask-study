@@ -5,7 +5,7 @@
 
 ## 课程特点
 #### 讲课风格通俗易懂，理论与实战相结合
-#### 教程：[视频 + 配套文档](https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&__biz=MzAxMjUzMDUxNw==&scene=23&album_id=3953527899931770888&count=3#wechat_redirect) + 配套的代码
+#### 教程：[获取视频](https://www.bilibili.com/list/3537108631292096/?spm_id_from=333.1387.0.0&sort_field=pubtime&tid=0&oid=114403416544860&bvid=BV14FLdzRERH&desc=0) + [获取配套文档](https://blog.csdn.net/luorongxi123/category_12954621.html?spm=1001.2014.3001.5482) + 配套的代码
 #### 最新本版，Python版本是3.12，Flask版本是3.10
 #### 即使是从没接触过Flsk的小白也看得懂学得会
 
