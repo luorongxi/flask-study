@@ -5,7 +5,7 @@
 
 ## 课程特点
 #### 讲课风格通俗易懂，理论与实战相结合
-#### 教程：视频 + 配套文档 + 配套的代码
+#### 教程：[视频 + 配套文档](https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&__biz=MzAxMjUzMDUxNw==&scene=23&album_id=3953527899931770888&count=3#wechat_redirect) + 配套的代码
 #### 最新本版，Python版本是3.12，Flask版本是3.10
 #### 即使是从没接触过Flsk的小白也看得懂学得会
 
@@ -29,5 +29,5 @@
 #### 13 Flask消息闪现
 #### 14 Flask日志
 #### 15 Flask集成WSGI中间件
-16 使用Flask扩展
-17 Flask部署到网络服务器
+#### 16 使用Flask扩展
+#### 17 Flask部署到网络服务器
