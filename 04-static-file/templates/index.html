@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <!-- 3种导入静态文件的方式 -->
+    <!-- 相对路径方式 -->
+    <!--<link rel="stylesheet" href="../static/index.css">-->
+    <!-- 从项目根路径开始找 -->
+    <!--<link rel="stylesheet" href="/static/index.css">-->
+    <!-- Janja2反向解析 -->
+    <!-- url_for()函数实际上是在请求Flask帮忙生成一个URL，这个URL指向应用中静态文件目录static下的index.css文件 -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body>
+    <h3>Index</h3>
+    <hr/>
+    <h4>name: {{name}}</h4>
+</body>
+</html>

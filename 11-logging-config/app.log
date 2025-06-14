@@ -1,0 +1,5 @@
+2025-05-02 15:53:30,031 - ERROR - app.py:50 - Exception occurred: An example exception
+Traceback (most recent call last):
+  File "D:\PycharmProjects\flask-study\11-logging-config\app.py", line 48, in error
+    raise Exception("An example exception")
+Exception: An example exception
