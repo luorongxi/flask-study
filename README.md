@@ -31,3 +31,15 @@
 #### 15 Flask集成WSGI中间件
 #### 16 使用Flask扩展
 #### 17 Flask部署到网络服务器
+
+## 创作不易，别忘了点亮Star，你们的支持，是我源源不断的动力。
+
+#### 欢迎加入交流群
+
+- 微信公众号
+
+![微信公众号](docs/images/flyoss_wx_qrcode.jpg)
+
+- QQ技术交流群
+
+![QQ技术交流群](docs/images/flyoss_qq_qrcode.png)
